@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+  <testsuite name="unit">
+    <testcase classname="calculator" name="test_add" time="0.25"><failure>Example body, excluded from comparison.</failure></testcase>
+    <testcase classname="calculator" name="test_divide" time="0.10"/>
+    <testcase classname="calculator" name="test_round"><skipped/></testcase>
+    <testcase classname="calculator" name="test_multiply" time="0.01"/>
+  </testsuite>
+</testsuites>

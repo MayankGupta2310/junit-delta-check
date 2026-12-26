@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+  <testsuite name="unit">
+    <testcase classname="calculator" name="test_add" time="0.05"/>
+    <testcase classname="calculator" name="test_divide" time="0.20"><failure/></testcase>
+    <testcase classname="calculator" name="test_round" time="0.02"/>
+    <testcase classname="calculator" name="test_subtract" time="0.01"/>
+  </testsuite>
+</testsuites>
